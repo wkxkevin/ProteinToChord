@@ -1,0 +1,2 @@
+biopython==1.87
+music21==9.9.1

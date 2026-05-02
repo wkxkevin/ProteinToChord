@@ -1,0 +1,11 @@
+Setup
+1. run "chmod +x startup.sh"
+2. run "sudo ./startup.sh"
+3. if pip is not installed, install it and do (2) again
+4. "source venv/bin/activate" if not in enviroment
+
+Run
+1. Create a file called protein.txt and put the dna string in there
+2. Run "python proteintomp3.py"
+3. For every different protein string, replace what's in protein.txt
+4. The output is in the file "output.xml" which you can open in something like musescore to play as music
